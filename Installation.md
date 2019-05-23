@@ -61,6 +61,7 @@ In the above picture, I've moved my still existent main Python installation abov
 You can install Tagmaps in the conda base environment, but it is always better to organize python packages in separate __environments__ that can be used separately for separate projects.
 
 To create a new conda environment:
+
 * either open Anaconda Prompt
 * or console/cmd (if you added conda to __Path__
 * type `conda create -n tagmaps_env python=3.6 -y`
