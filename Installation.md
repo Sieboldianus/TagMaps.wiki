@@ -20,7 +20,7 @@ To install Chcolatey:
 
 * Open cmd with administrator privileges: 
     * in Windows 10, click on start (or hit the ⊞ Win-Key), type "cmd", right click on **Open Command Prompt** and select "Run as Administrator" ![](https://ad.vgiscience.org/links/imgs/2019-05-23_cmd-run-as-admin.png)
-* enter the following command (taken from the choco [installation instructions](https://chocolatey.org/install):    
+* enter the following command (taken from the choco [installation instructions](https://chocolatey.org/install)):    
 ```
 @"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -InputFormat None -ExecutionPolicy Bypass -Command "iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))" && SET "PATH=%PATH%;%ALLUSERSPROFILE%\chocolatey\bin"
 ```
