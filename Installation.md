@@ -71,6 +71,8 @@ It also does not matter where your prompt/console is opened (e.g. C:/temp/ or C:
 # Install Tagmaps
 
 * first, activate the environment that was just created by typing: `conda activate tagmaps_env`
+* add conda-forge to the list of channels: `conda config --add channels conda-forge`
+    * [conda-forge](https://anaconda.org/conda-forge) is a community managed branch of anaconda packages
 * install tagmaps in `tagmaps_env` with `conda install tagmaps -y`
 
 ![](https://ad.vgiscience.org/links/imgs/2019-05-23_install_tagmaps.gif)
