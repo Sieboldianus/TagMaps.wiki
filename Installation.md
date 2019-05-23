@@ -10,7 +10,7 @@ There are many ways to install python tools. As lined out on Github, these are t
 2. The recommended way to install the package is with `conda install tagmaps`. Before, make sure that **conda-forge** is added as a channel: `conda config --add channels conda-forge`
 3. If you need to install with pip, it is recommended to install all dependencies first (e.g. Windows users: use [Gohlke wheels](<https://www.lfd.uci.edu/~gohlke/pythonlibs/>) if available) and then run `pip install tagmaps`
 
-Of these 3 choices, using conda is the choice that I prefer. Here's the list of steps to get it running from Scratch. This guide uses pictures from Windows 10, but should also work in Windows 7 - note that some steps may slighly differ.
+Of these 3 choices, using conda is the one that I prefer. Here's the list of steps to get it running from Scratch. This guide uses pictures from Windows 10, but should also work in Windows 7 - note that some steps may slighly differ.
 
 # Install Chocolatey
 
