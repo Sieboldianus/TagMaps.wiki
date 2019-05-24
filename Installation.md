@@ -6,11 +6,11 @@
 This is a brief guide for installing [Tagmaps](https://github.com/Sieboldianus/TagMaps) package in Windows.
 There are many ways to install python tools. As lined out on Github, these are the 3 most common:
 
-1. The easiest way for Windows users is to download the newest pre-compiled build from [releases](../../releases) and run `tagmaps.exe`
+1. The easiest way for Windows users is to download the newest pre-compiled build from [releases](https://github.com/Sieboldianus/TagMaps/releases) and run `tagmaps.exe`
 2. The recommended way to install the package is with `conda install tagmaps`. Before, make sure that **conda-forge** is added as a channel: `conda config --add channels conda-forge`
 3. If you need to install with pip, it is recommended to install all dependencies first (e.g. Windows users: use [Gohlke wheels](<https://www.lfd.uci.edu/~gohlke/pythonlibs/>) if available) and then run `pip install tagmaps`
 
-Of these 3 choices, using conda is the one that I prefer. Here's the list of steps to get it running from scratch. This guide uses pictures from Windows 10, but should also work in Windows 7 - note that some steps may slighly differ.
+Of these 3 choices, **using conda is the one that I prefer**. Here's the list of steps to get it running from scratch. This guide uses pictures from Windows 10, but should also work in Windows 7 - note that some steps may slighly differ.
 
 # Install Chocolatey
 
