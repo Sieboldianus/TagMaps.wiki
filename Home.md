@@ -122,7 +122,7 @@ There're two types of input that can be processed by tagmaps with the provided f
 
 ### A: raw data
 
-This is the most typical situation. If you have messy raw data, you can also provide a CSV with the following header:
+This is the most typical situation. If you have messy raw data, use this approach and simply provide a CSV with the following header:
 
 ```CSS
 origin_id,post_guid,latitude,longitude,user_guid,post_create_date,post_publish_date,post_thumbnail_url,post_views_count,post_like_count,post_url,tags,emoji,post_title,post_body,post_geoaccuracy,post_comment_count,post_type,post_filter,place_guid,place_name
@@ -131,7 +131,7 @@ origin_id,post_guid,latitude,longitude,user_guid,post_create_date,post_publish_d
 2,4eb6a10a8a4ee89cbd5f8c0163252ae0,49.411208,8.714927,6a770936ffc514f317a1572c940acd2e,2012-04-21 12:09:07,2012-05-14 16:27:29,,87,,,germany;heidelberg;2012;friendlyflickr,"",DSC_3734.JPG,,latlng,,,,,
 ```
 
-If this header is detected, tagmaps will apply some basic filtering and cleanup procedures to filter the often noisy raw data found on social media. Here is an overview of required fields (for most fields, data can be left empty if not available, but the header must be present):
+If this header is detected, tagmaps will apply some basic filtering and cleanup procedures to filter the often noisy raw data found on social media. Here is an overview of minimum required fields (for most fields, data can be left empty if not available, but the header must be present):
 
 * `origin_id` - an ID for each input source (if you have only one input source, use e.g. `0`). If multiple sources are provided, tagmaps will try to normalize each datasource separately (e.g. Flickr = 1, Twitter = 2)
 * `post_guid` - a unique ID for each post, used to identify duplicates
