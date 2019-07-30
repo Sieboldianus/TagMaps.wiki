@@ -64,21 +64,21 @@ To create a new conda environment:
 
 * either open Anaconda Prompt
 * or console/cmd (if you added conda to __Path__
-* type `conda create -n tagmaps_env python=3.6 -y`
+* check if you have the latest version of conda package manager with `conda update conda`
+* afterwards, type `conda create -n tagmaps_env -y` to initialize a new env called _tagmaps_env_
 
-The `python=3.6` option is optional, but since many python packages are still not compatible with Python 3.7, this can prevent problems.
-It also does not matter where your prompt/console is opened (e.g. C:/temp/ or C:/Windows/system32 etc.). The conda environment will always be created in `C:\tools\miniconda3\envs`
+Note that it does not matter where your prompt/console is opened (e.g. `C:/temp/` or `C:/Windows/system32` etc.). The conda environment will always be created in `C:\tools\miniconda3\envs`.
 
 # Install Tagmaps
 
 * first, activate the environment that was just created by typing: `conda activate tagmaps_env`
-* add conda-forge to the list of channels: `conda config --add channels conda-forge`
+* add conda-forge to the list of channels (for this env only): `conda config --add channels conda-forge`
     * [conda-forge](https://anaconda.org/conda-forge) is a community managed branch of anaconda packages
 * install tagmaps in `tagmaps_env` with `conda install tagmaps -y`
 
 ![](https://ad.vgiscience.org/links/imgs/2019-05-23_install_tagmaps.gif)
 
-This will install `tagmaps` package and all depdendencies to `tagmaps_env`.
+This will install `tagmaps` package and all dependencies to `tagmaps_env`.
 
 # Test Tagmaps
 
@@ -86,8 +86,10 @@ To verify it the package install works:
 
 * go to the resource folder on [Github Tagmaps](https://github.com/Sieboldianus/TagMaps/tree/master/resources)
 * download the folders `01_Input` and `00_Config` and its contents somewhere, e.g.:
-    * `01_Input:` ![](https://ad.vgiscience.org/links/imgs/2019-05-23_test_folder.png)
-    * `00_Config:` ![](https://ad.vgiscience.org/links/imgs/2019-05-23_test_folder2.png)
+    * `01_Input:`  
+    ![](https://ad.vgiscience.org/links/imgs/2019-05-23_test_folder.png)
+    * `00_Config:`  
+    ![](https://ad.vgiscience.org/links/imgs/2019-05-23_test_folder2.png)
 * go one folder up, hold down `Shift` and right click somewhere
 * either select **Open Power Shell Window here** or **Open command Window here**
     * you may also open `Anaconda prompt` or cmd console (⊞ Win-Key)
@@ -97,6 +99,29 @@ To verify it the package install works:
 
 This should start tagmaps process the example file in `01_Input` subfolder using the example config files in `00_Config`:
 ![](https://ad.vgiscience.org/links/imgs/2019-05-23_run_tagmaps.gif)
+
+## Troubleshooting
+
+The following is an (incomplete) list of issues and solutions.
+
+1. 'proj' datadir not found
+
+If you see the following after running `tagmaps` in your shell:
+
+```bash
+proj_create: Cannot find proj.db
+proj_create: no database context specified
+proj_create: Cannot find proj.db
+proj_create: no database context specified
+```
+
+.. you might be using an incompatible shell, such as Git Bash, in Windows. The problem relates to the way pyproj stores the location of the proj datadir.
+
+Newer versions of pyproj use environment vars that get activate with the env itself (e.g. `conda activate tagmaps`).
+
+This does not work when using Git Bash in Windows. Check if `PROJ_LIB` environmental variable is available with `echo %PROJ_LIB%` should point to `miniconda3\envs\tagmaps2_env\Library\share\proj`.
+
+Solution: Use native Windows command line. You can access the command line in your current folder by holding `Shift` + `Rightclick` and selecting "Open command Window here".
 
 # Check results
 
